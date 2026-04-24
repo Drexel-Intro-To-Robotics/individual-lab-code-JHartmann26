@@ -1,7 +1,7 @@
 import sys
 from PIL import Image
 import copy
-import Queue
+import queue
 import math
 import matplotlib.pyplot as plt
 
@@ -29,7 +29,7 @@ path = []  # an ordered list of (x,y) tuples, representing the path to traverse 
 expanded = {}  # a dictionary of (x,y) tuples, representing nodes that have been expanded
 frontier = {}  # a dictionary of (x,y) tuples, representing nodes to expand to in the future
 
-open = Queue.PriorityQueue()
+open = queue.PriorityQueue()
 came_from = {}
 cost_so_far = {}
 
